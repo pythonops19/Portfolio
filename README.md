@@ -2,8 +2,8 @@
 
 Personal portfolio website for **Yuvraj Somkuwar** — Software Developer | AI & Automation Enthusiast.
 
-- **Live Site:** https://pythonops19.github.io/portfolio/
-- **Resume:** https://pythonops19.github.io/resume/
+- **Live Site:** https://pythonops19.github.io/Portfolio/
+- **Resume:** https://pythonops19.github.io/Resume/
 - **GitHub:** https://github.com/pythonops19
 - **LinkedIn:** https://www.linkedin.com/in/yuvraj-somkuwar-134596386
 - **Email:** yuvrajsomkuwar13@gmail.com
